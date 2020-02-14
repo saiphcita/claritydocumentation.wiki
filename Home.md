@@ -31,3 +31,74 @@ Clarity main modules are :
 * Diagnostic
 * Data
 * Core
+
+Each module including Clarity has the following  methods
+
+* start
+* end
+
+When Clarity start function is called, the [Core](Core) module checks if the current browser is compatable with clarity,
+if the compatibility test passes, the Clarity start function, calls the start function of each module: 
+
+
+```
+core.start();
+data.start();
+diagnostic.start();
+layout.start();
+interaction.start();
+```
+
+Otherwise non of the modules are initialized.
+
+### Clarity config
+
+Clarity's start functions can receive an optional config parameter, which is used to configure Clarity's behavior.
+
+The config object is defined by the following interface:
+```
+export interface Config {
+    projectId?: string;
+    longtask?: number;
+    lookahead?: number;
+    distance?: number;
+    interval?: number;
+    delay?: number;
+    expire?: number;
+    ping?: number;
+    timeout?: number;
+    shutdown?: number;
+    cssRules?: boolean;
+    lean?: boolean;
+    tokens?: string[];
+    url?: string;
+    onstart?: (data: ClarityInfo) => void;
+		upload?: (data: string, sequence?: number, last?: boolean) => void;
+}
+
+```
+## Config attributes
+
+* projectId
+* longtask
+* lookahead
+* distance
+* interval
+* delay
+* expire
+* ping
+* timeout
+* shutdown
+* cssRules
+* lean
+* tokens
+* url
+
+## Config methods callbacks
+
+# onstart
+onstart callback is called once clarity and all clarity modules are initialized.
+
+# upload
+upload callback is called each time the upload module uploads clarity events to the server.
+
