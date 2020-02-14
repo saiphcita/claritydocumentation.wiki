@@ -21,9 +21,8 @@ The easiest way to get started is to follow the installation guide
 * A Website
 * Some development experience
 
-## Goal of Clarity Library
 
-
+# Main modules
 Clarity main modules are :
 
 * Layout
@@ -32,12 +31,15 @@ Clarity main modules are :
 * Data
 * Core
 
+## Modules common functions
+
 Each module including Clarity has the following  methods
-
-* start
-* end
-
-When Clarity start function is called, the [Core](Core) module checks if the current browser is compatable with clarity,
+```
+start
+end
+```
+### start function
+When Clarity start function is called, the [Core](Core) module checks if the current browser running is compatible with clarity,
 if the compatibility test passes, the Clarity start function, calls the start function of each module: 
 
 
@@ -48,6 +50,10 @@ diagnostic.start();
 layout.start();
 interaction.start();
 ```
+
+### end function
+
+
 
 Otherwise non of the modules are initialized.
 
