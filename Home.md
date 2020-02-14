@@ -50,12 +50,13 @@ diagnostic.start();
 layout.start();
 interaction.start();
 ```
+if the compatibility test fails, non of the modules are initialized.
 
 ### end function
 
 
 
-Otherwise non of the modules are initialized.
+
 
 ### Clarity config
 
