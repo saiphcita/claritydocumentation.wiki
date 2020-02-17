@@ -35,10 +35,10 @@ Clarity main modules are :
 
 Each module including Clarity has the following  methods
 ```
-start
-end
+start()
+end()
 ```
-### start function
+### start()
 When Clarity start function is called, the [Core](Core) module checks if the current browser running is compatible with clarity,
 if the compatibility test passes, the Clarity start function, calls the start function of each module: 
 
@@ -52,7 +52,7 @@ interaction.start();
 ```
 if the compatibility test fails, non of the modules are initialized.
 
-### end function
+### end()
 
 
 
