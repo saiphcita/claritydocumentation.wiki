@@ -101,6 +101,10 @@ export interface Config {
 * tokens
 * url
 
+* projectId: The project id used as an identifier, this is specific for clarity projects created with through the Microsoft Clarity Website, all uploaded json packages contain the projectId, for identification purposes for the backend.
+
+* longtask: number in milliseconds that sets the limit for clasifing a task as long.
+
 ## Config methods callbacks
 
 # onstart
