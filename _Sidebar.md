@@ -8,6 +8,9 @@
 1. [Data](Data)
 1. [Diagnostic](Diagnostic)
 1. [Interaction](Interaction)
+#### Clarity Types
+1. [Layout](Layout)
+1. [Core](Core)
 #### Javascript API
 1. [Upload](Upload)
 1. [Encode](Encode)
