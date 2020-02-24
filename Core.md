@@ -1,12 +1,5 @@
 ## Core
 
-projectId: The project id used as an identifier, this is specific for clarity projects created with through the Microsoft Clarity Website, all uploaded json packages contain the projectId, for identification purposes for the backend.
-
-longtask: number in milliseconds that sets the limit for clasifing a task as long.
-
-
----
-
 Module that has many responsabilities, that checks browser compatibility with clarity, as well as time statistics. The time statistics of each event is later used by the [decode module](decode) in order to replay the events.
 
 It also schedules the events
