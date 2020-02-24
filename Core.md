@@ -1,4 +1,3 @@
-## Core
 
 Module that has many responsibilities, checks browser compatibility with clarity, as well as time statistics. The time statistics of each event is later used by the [decode module](decode) in order to replay the events.
 
@@ -10,11 +9,9 @@ It also schedules the events
 The module uses the [core](core) event [bind](core#bind) function to bind to the window to report the error. Sends back an error only, if the handler has valid [ErrorEvent](types#errorevent).
 The error message contains, the line number, file, and stacktrace.
 
-## Submodules
+## task
 
-### task
-
-Is to schedule events, using a priority queue, ordered by the priority of each task. 
+The **task** submodule is responsible of scheduling events. The scheduling of events is done using a priority queue, ordered by the priority of each task.
 
 #### schedule
 
@@ -54,9 +51,9 @@ clears
 
 
 
-### event
+## event
 
-Module that keeps track of all event listeners added, 
+The **event** submodule that keeps track of all event listeners added, 
 the Module declares a local Module array, ```bindings```, which stores the event listeners. The array bindings is the used to remove the event listener with the reset function
 the function 
 #### bind()
@@ -66,15 +63,15 @@ Adds an event listener to `target`, and measure the time the event takes using t
 
 Removes all event listeners  added by [bind](#bind).
 
-### Measure
+## Measure
 
-Measure the time it takes to excecute the function using `performance.now()`. It then uses metric to accumulate total duration, and function invoke statistics. 
+The **Measure** submodule, measures the time it takes to excecute the function using `performance.now()`. It then uses metric to accumulate total duration, and function invoke statistics. 
 Measure is a good way to identify processes that are taking longer than expected. Using the [Clarity config.longtask](clarity#config))
  config paramenter, can be set to track task that take longer than the defined `config.longtask` parameter.
 If the duration of the task is longer than the`config.longtask`, the task is also added to the `Metric.LongTaskCount`
 and the new max is set to MaxThreadBlockDuration
 
-### Metric
+## Metric
 
 This is a helper module, used by [Measure](measure) and other modules, to track certain metrics, defined by the [Metric enum module](enum#metric) 
 :
