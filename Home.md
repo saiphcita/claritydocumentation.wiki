@@ -31,6 +31,8 @@ Clarity main modules are :
 * Data
 * Core
 
+![clarity](https://user-images.githubusercontent.com/1920117/75125013-693ea980-5678-11ea-95af-d4043a117626.jpg)
+
 ## Modules common functions
 
 Each module including Clarity has the following  methods
@@ -85,9 +87,8 @@ export interface Config {
 
 ```
 ## Config attributes
-
-* projectId
-* longtask
+* projectId: The project id used as an identifier, this is specific for clarity projects created with through the Microsoft Clarity Website, all uploaded json packages contain the projectId, for identification purposes for the backend.
+* longtask: Number in milliseconds that sets the limit for clasifing a task as long.
 * lookahead
 * distance
 * interval
