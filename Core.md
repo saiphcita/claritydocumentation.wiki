@@ -68,7 +68,7 @@ Removes all event listeners  added by [bind](#bind).
 
 ### Measure
 
-Measure the time it takes to excecute the function using `performance.now(). It then uses metric to accumulate total duration, and function invoke statistics. 
+Measure the time it takes to excecute the function using `performance.now()`. It then uses metric to accumulate total duration, and function invoke statistics. 
 Measure is a good way to identify processes that are taking longer than expected. Using the [Clarity config.longtask](clarity#config))
  config paramenter, can be set to track task that take longer than the defined `config.longtask` parameter.
 If the duration of the task is longer than the`config.longtask`, the task is also added to the `Metric.LongTaskCount`
