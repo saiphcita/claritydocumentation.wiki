@@ -82,7 +82,7 @@ This is a helper module, used by [Measure](measure) and other modules, to track 
 
 #### count(metric: Metric, increment: Number)
 
-Keeps a count for all calls given an specific `metric`, increments the number of calls by an `increment` amount.
+Keeps a count of all calls given an specific `metric`, increments the number of calls by an `increment` amount.
 
 #### accumulate(metric: Metric, increment: Number)
 
