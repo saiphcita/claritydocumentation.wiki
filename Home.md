@@ -58,8 +58,6 @@ if the compatibility test fails, non of the modules are initialized.
 
 
 
-
-
 ### Clarity config
 
 Clarity's start functions can receive an optional config parameter, which is used to configure Clarity's behavior.
