@@ -4,6 +4,7 @@ We will start by exploring the wordpress instalation directory, and copying the 
 
 Continue by opening the **clarity.php** file. In this file we will set up some general but essential functions.
 
+# Register Activation Hook
 First, we create a function named **clarity_on_activation** which will call **clarity_db_table_creation**. This second function creates a table to store the Clarity events and can be found in the file **plugin_dbtable_creation.php**.
 
 For this function, a native Wordpress Function is called ‘register_activation_hook’, which sets the activation hook for a plugin. To read more about it, please visit its documentation at: [https://developer.wordpress.org/reference/functions/register_activation_hook/](https://developer.wordpress.org/reference/functions/register_activation_hook/)
@@ -14,7 +15,7 @@ function clarity_on_activation(){
   clarity_db_table_creation();
 }
 ```
-
+# Enqueue Clarity js Scripts
 Secondly, we enqueue our two JavaScript files which compound the Clarity library: clarity_lib and clarity_decode.
 To do so, we create a custom function that will call a Wordpress function named **wp_enqueue_script** twice, once for each file. To read more on how to use it, please check its documentation at [https://developer.wordpress.org/reference/functions/wp_enqueue_script/](https://developer.wordpress.org/reference/functions/register_activation_hook/)
 Our custom function will be used as a second argument by the add_action hook. It will be hooked to the action named **admin_enqueue_scripts**, which functions as a first argument.
@@ -25,8 +26,8 @@ function clarity_admin_scripts(){
   wp_enqueue_script('clarity-decode',  plugins_url('clarity/clarity_lib/decode.dev.js'), array());
 }
 ```
-
-Thirdly, we create a custom function to insert  the clarity script to all website pages. This function will use the **add_action** action hook. Its first parameter will be **wp_head** to add the script to the head of each HTML file.  Its second parameter is the name of our custom function.
+# Adding tracking code to all wordpress pages
+Thirdly, we create a custom function to insert the clarity script to all website pages. This function will use the **add_action** action hook. Its first parameter will be **wp_head** to add the script to the head of each HTML file.  Its second parameter is the name of our custom function.
 Inside the function, we get the website url by calling **site_url**, another Wordpress function.
 Since admins behaviour does not represent how a website is used, we prevent Clarity from storing such events in our database by checking whether the a Wordpress user is logged or not. If no user is logged, add the script to the HTML head tags.
 
@@ -67,7 +68,7 @@ function clarity_add_script_to_header(){
   }
 }
 ```
-
+# Frontend calls backend via AJAX POST request
 Finally, we establish our url for AJAX calls using hooking our function to the  **wp_head** action in our add_action hook.
 We open a script tag and define a variable named ajaxurl which calls **admin_url**, a Wordpress function which takes **admin-ajax.php** as a string parameter. **admin-ajax.php** is part of a Wordpress site architecture.
 ```
