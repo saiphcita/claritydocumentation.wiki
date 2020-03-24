@@ -1,7 +1,7 @@
 #### Clarity Library
 1. [Importing Clarity Library](importing_clarity)
 1. [Storing Clarity Events](REST-API-that-Records-Clarity-Events-via-a-Wordpress-Plugin)
-1. [Visualizing Clarity Recorded Events](visualizing_clarity)
+1. [Visualizing Clarity Recorded Events](Visualizing-Clarity)
 #### Clarity Core
 1. [Layout](Layout)
 1. [Core](Core)
