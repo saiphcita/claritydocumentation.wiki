@@ -1,5 +1,8 @@
 The following tutorial will walk you through the activation of a rest api that will record clarity events via a wordpress plugin. The clarity events will be stored on a mysql database.
 
+The project files can be found in the following git repository:
+[https://github.com/saiphcita/wordpress_plugin](https://github.com/saiphcita/wordpress_plugin)
+
 We will start by exploring the wordpress instalation directory, and copying the clarity folder to the next directory  wordpress\htdocs\wp-content\plugins
 
 Continue by opening the **clarity.php** file. In this file we will set up some general but essential functions.
