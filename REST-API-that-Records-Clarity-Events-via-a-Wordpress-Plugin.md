@@ -85,8 +85,8 @@ function clarity_admin_ajax(){
 
 Now we will open the file under admin/clarity_api_to_backend.php
 
-* This function uses a global Wordpress class named wpdb. 
-* It inserts as a raw each clarity event to a database table. The table name is a concatenation of the Wordpress database prefix and the word ‘clarity’.
+* This function uses a global Wordpress class named *wpdb*. 
+* It inserts as a raw each clarity event to a database table. The table name is a concatenation of the Wordpress database prefix and the word *clarity*.
 * Such table is composed by the following columns: *time*, *eventNumber*, *eventInfo0*, *computerId*, *sessionId1*, *sessionId2*, *sessionId3*, *eventInfo1*, *sessionId2*, and *events*.
 * Once the data is stored, it is prepared and stored in two documents. Both contain the same data. What changes is their format. A first is a PHP file and the second is a json file.
 * File names have the following convention:
@@ -96,6 +96,34 @@ Now we will open the file under admin/clarity_api_to_backend.php
 *sessionId3*
 *eventNumber*
 
+```
+function clarity_api_to_backend( $data ) {
+
+  $entityBody = file_get_contents('php://input');
+  $body = json_decode($entityBody);
+
+  global $wpdb;
+  $table_name = $wpdb->prefix . "clarity";
+  $charset_collate = $wpdb->get_charset_collate();
+	$e = $body->e;
+	$filename = $e[2]."_".$e[3]."_".$e[4]."_".$e[5]."_".$e[0].".txt";
+	$wpdb->insert(
+  	$table_name,
+  	array(
+  		'time' => current_time( 'mysql' ),
+  		'eventNumber' => $e[0],
+      'eventInfo0' => $e[1],
+      'computerId' => $e[2],
+      'sessionId1' => $e[3],
+      'sessionId2' => $e[4],
+      'sessionId3' => $e[5],
+      'eventInfo1' => $e[6],
+      'eventInfo2' => $e[7],
+  		'events' => $filename
+  	)
+	);
+}
+```
 ## Enabling API backend
 
 To enable the file *api_backend*, a rest route needs to be registered. 
@@ -109,5 +137,22 @@ In this particular case, a get method is specified together with a callback func
 For more information on how to use register_rest_route, check the Wordpress Documentation page: [https://developer.wordpress.org/reference/functions/register_rest_route/](https://developer.wordpress.org/reference/functions/register_rest_route/)
 
 The function *register_rest_route* needs to e embedded in another custom function which will be used as the second parameter for the add_action hook. The first parameter is *rest_api_init*, which corresponds to the name of the action to which the custom function is hooked.
+
+```
+add_action( 'rest_api_init', 'register_clarit_rest_route');
+
+function register_clarit_rest_route(){
+	register_rest_route( 'clarity', '/event', array(
+    'methods' => 'POST',
+    'callback' => 'clarity_api_to_backend',
+  ));
+
+  register_rest_route( 'clarity', '/event', array(
+    'methods' => 'GET',
+    'callback' => 'clarity_get_event',
+  ));
+}
+
+```
 
 For more information on how to use the add_action hook, check the Wordpress Documentation page: [https://developer.wordpress.org/reference/functions/add_action/](https://developer.wordpress.org/reference/functions/add_action/)
