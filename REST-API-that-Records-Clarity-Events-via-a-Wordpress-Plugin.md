@@ -81,3 +81,33 @@ function clarity_admin_ajax(){
   <?php
 }
 ```
+# Configuring REST API
+
+Now we will open the file under admin/clarity_api_to_backend.php
+
+* This function uses a global Wordpress class named wpdb. 
+* It inserts as a raw each clarity event to a database table. The table name is a concatenation of the Wordpress database prefix and the word ‘clarity’.
+* Such table is composed by the following columns: *time*, *eventNumber*, *eventInfo0*, *computerId*, *sessionId1*, *sessionId2*, *sessionId3*, *eventInfo1*, *sessionId2*, and *events*.
+* Once the data is stored, it is prepared and stored in two documents. Both contain the same data. What changes is their format. A first is a PHP file and the second is a json file.
+* File names have the following convention:
+*computerId*
+*sessionId1*
+*sessionId2*
+*sessionId3*
+*eventNumber*
+
+## Enabling API backend
+
+To enable the file *api_backend*, a rest route needs to be registered. 
+
+This can be done by using a Wordpress function named *register_rest_route*. This function takes three parameters:
+1. The first URL segment after core prefix
+2. The base URL for route you are adding
+3. Either an array of options for the endpoint, or an array of arrays for multiple methods.
+In this particular case, a get method is specified together with a callback function named *clarity_api_to_backend*.
+
+For more information on how to use register_rest_route, check the Wordpress Documentation page: [https://developer.wordpress.org/reference/functions/register_rest_route/](https://developer.wordpress.org/reference/functions/register_rest_route/)
+
+The function *register_rest_route* needs to e embedded in another custom function which will be used as the second parameter for the add_action hook. The first parameter is *rest_api_init*, which corresponds to the name of the action to which the custom function is hooked.
+
+For more information on how to use the add_action hook, check the Wordpress Documentation page: [https://developer.wordpress.org/reference/functions/add_action/](https://developer.wordpress.org/reference/functions/add_action/)
