@@ -1,11 +1,11 @@
 # Visualizing Clarity Recorded Events
 
-This tutorial is a continuation of [Storing clarity events](storing_clarity)
+This tutorial is a continuation of [Storing Clarity Events.](storing_clarity)
 
-After having some events stored in a DB, its now time to fetch and display then on the front end.
+After having some events stored in a DB, it is now time to fetch and display then on the front end.
 We now open the admin/settings_callbacks.php file, 
 
-The first section we want to take a look at the definiton of the function `clarity_section_project_id_callback` . This php functions runs on the backend when the page is generated,  this functions queries the databases, and returns a list of all events that are stored in the db.
+The first section we want to take a look at is the definition of the function `clarity_section_project_id_callback` . This php functions runs on the backend when the page is generated,  this functions queries the databases, and returns a list of all events that are stored in the db.
 ```
 function clarity_section_project_id_callback(){
   global $wpdb;
@@ -48,8 +48,7 @@ We call our php backend by doing an ajax request, this returns a json, which nee
 
 # Displaying Clarity events
 
-To display the saved events, we need to render the page in which the events where events tracked,
-we can do this with an iframe: 
+To display the saved events, we need to render the page in which the events were tracked, we can do this with an iframe: 
 
 ```
     <iframe id="clarity-render-iframe" src="<?= get_home_url() ?>" width="80%" height="100%" onload="onLoadHandler();">
