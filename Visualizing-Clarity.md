@@ -1,6 +1,6 @@
 # Visualizing Clarity Recorded Events
 
-This tutorial is a continuation of [Storing clarity events (storing_clarity)
+This tutorial is a continuation of [Storing clarity events](storing_clarity)
 
 After having some events stored in a DB, its now time to fetch and display then on the front end.
 We now open the admin/settings_callbacks.php file, 
