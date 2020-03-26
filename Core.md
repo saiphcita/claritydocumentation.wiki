@@ -1,12 +1,7 @@
-This module has many responsibilities, on one hand it checks browser compatibility with clarity, as well as time statistics. The time statistics of each event is later used by the [decode module](decode) in order to replay the events.
-
-This module is also in charge of scheduling the events:
-
-* ScriptError
-* ImageError
-
-The module uses the [core](core) event [bind](core#bind) function to bind to the window to report the error. Sends back an error only, if the handler has valid [ErrorEvent](types#errorevent).
+This module has three main responsibilities: (1) check browser compatibility with clarity; check  time statistics (Notice that the time statistics of each event is later used by the [decode module](decode) in order to replay the events; and (3) schedule error processing events. The error processing events that this module schedules are: (a) ScriptError; and (b) ImageError. The module uses the [core](core) event [bind](core#bind) function to bind to the window to report the error. It sends back an error only, if the handler has valid [ErrorEvent](types#errorevent).
 The error message contains, the line number, file, and stacktrace.
+
+In order to conduct these three main responsibilities. The modules has the following sub-modules:
 
 ## task
 
