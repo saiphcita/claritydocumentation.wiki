@@ -12,7 +12,7 @@ Clarity is a project in active development. While it's not yet ready for product
 
 # Getting started
 
-The easiest way to get started is to follow the installation guide
+The easiest way to get started is to follow the installation guide:
 
 [Importing Clarity library](https://github.com/saiphcita/claritydocumentation/wiki/Importing-Clarity-Library)
 
@@ -23,7 +23,7 @@ The easiest way to get started is to follow the installation guide
 
 
 # Main modules
-Clarity main modules are :
+The main modules that Clarity has are :
 
 * Layout
 * Interaction
@@ -33,7 +33,7 @@ Clarity main modules are :
 
 ![clarity](https://user-images.githubusercontent.com/1920117/75125013-693ea980-5678-11ea-95af-d4043a117626.jpg)
 
-## Modules common functions
+## Common Functions of the Modules
 
 Each module including Clarity has the following  methods
 ```
@@ -85,8 +85,9 @@ export interface Config {
 
 ```
 ## Config attributes
-* **projectId**: The project id used as an identifier, this is specific for clarity projects created with through the Microsoft Clarity Website, all uploaded json packages contain the projectId, for identification purposes for the backend.
+* **projectId**: The project id is a unique identifier for your website that is used within the main Microsoft Clarity Website. All data packages gathered from your site will contain the projectId, for identification purposes for the backend.
 * **longtask**: Number in milliseconds that sets the limit for clasifing a task as long.
+The rest are general variables whose description relates to their name.
 * lookahead
 * distance
 * interval
