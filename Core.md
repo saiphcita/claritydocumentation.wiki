@@ -1,7 +1,6 @@
+This module has many responsibilities, on one hand it checks browser compatibility with clarity, as well as time statistics. The time statistics of each event is later used by the [decode module](decode) in order to replay the events.
 
-Module that has many responsibilities, checks browser compatibility with clarity, as well as time statistics. The time statistics of each event is later used by the [decode module](decode) in order to replay the events.
-
-It also schedules the events
+This module is also in charge of scheduling the events:
 
 * ScriptError
 * ImageError
