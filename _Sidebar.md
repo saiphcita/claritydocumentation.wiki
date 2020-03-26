@@ -6,7 +6,7 @@
 1. [Diagnostic](Diagnostic)
 1. [Interaction](Interaction)
 
-#### Clarity Library
+#### Examples Using Clarity Library
 1. [Storing Clarity Events](REST-API-that-Records-Clarity-Events)
 1. [Visualizing Clarity Recorded Events](Visualizing-Clarity)
 #### Javascript API
