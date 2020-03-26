@@ -8,7 +8,7 @@
 
 #### Examples Using Clarity Library
 1. [Storing Clarity Events](REST-API-that-Records-Clarity-Events)
-1. [Visualizing Clarity Recorded Events](Visualizing-Clarity)
+1. [Visualizing Clarity Events](Visualizing-Clarity)
 #### Javascript API
 1. [Upload](Upload)
 1. [Encode](Encode)
