@@ -1,8 +1,8 @@
 # Interaction module
 
-This module tracks how a user interacts with the website. 
+This module tracks how a user interacts with the website. To accomplish this goal, the module has the following sub-modules:
 
-## Imported Modules
+## Modules
 * Pointer
 * Resize
 * Scroll
@@ -12,7 +12,7 @@ This module tracks how a user interacts with the website.
 
 ## Description
 
-* Pointer: it follows the mouse and touch events (up, down, move, click, mouse wheel, double click, touch start, touch move and touch cancel).
+* Pointer: it tracks the mouse and touch events (up, down, move, click, mouse wheel, double click, touch start, touch move and touch cancel).
 * Resize: it registers the window height and width when the browser is resized.
 * Scroll: it sends the generated X and Y offsets when the screen is scrolled, either vertically or horizontally.
 * Selection: it encodes the data produced by a selection event as a node (anchorNode).
