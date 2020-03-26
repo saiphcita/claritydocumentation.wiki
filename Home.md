@@ -81,28 +81,25 @@ export interface Config {
     url?: string;
     onstart?: (data: ClarityInfo) => void;
 		upload?: (data: string, sequence?: number, last?: boolean) => void;
+    upload?: (data: string, sequence?: number, last?: boolean) => void;
 }
 
 ```
 ## Config attributes
 * **projectId**: The project id is a unique identifier for your website that is used within the main Microsoft Clarity Website. All data packages gathered from your site will contain the projectId, for identification purposes for the backend.
 * **longtask**: Number in milliseconds that sets the limit for clasifing a task as long.
-
-
-The rest are general variables whose description relates to their name.
-* lookahead
-* distance
-* interval
-* delay
-* expire
-* ping
-* timeout
-* shutdown
-* cssRules
-* lean
-* tokens
-* url
-
+* **lookahead**: Default value set to 500 milliseconds
+* **distance**: Default value set to 20 pixels
+* **interval**: Default value set to 25 milliseconds
+* **delay**: Default value set to 1 second
+* **expire**: Default value set to 7 days
+* **ping**: Default value set to 1 minute
+* **timeout**: Default value set to 10 minutes
+* **shutdown**: Default value set to 2 hours
+* **cssRules**: Default value set to false,
+* **lean**: Default value set to false,
+* **tokens**: Authorizations tokens for server authentication, if necesary
+* **url**: URL to upload clarity events
 
 ## Config methods callbacks
 
