@@ -2,7 +2,7 @@
 
 This module conducts two main tasks: (1) encoding and uploading data to the backend; (2) identifying how much time each event on your site actually takes (notice that an event is something that the user does when visiting your site, e.g., "scrolling the screen," "clicking an image" etc. 
 
-In order to complete these two main tasks, the module defines and uses the folling sub-modules
+In order to complete these two main tasks, the module defines and uses the following sub-modules:
 
 ## Sub-modules
 * Encode
