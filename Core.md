@@ -1,11 +1,12 @@
-This module has three main responsibilities: (1) check browser compatibility with clarity; check  time statistics (Notice that the time statistics of each event is later used by the [decode module](decode) in order to replay the events; and (3) schedule error processing events. The error processing events that this module schedules are: (a) ScriptError; and (b) ImageError. The module uses the [core](core) event [bind](core#bind) function to bind to the window to report the error. It sends back an error only, if the handler has valid [ErrorEvent](types#errorevent).
+This module has the main responsibility of structuring the events that happen on your website. An event involves a particular action that a user did on your site (e.g., scroll your site, or click an image.)
+In order to do this, this module does three main things: (1) check browser compatibility with clarity; check  time statistics (Notice that the time statistics of each event is later used by the [decode module](decode) in order to replay the events; and (3) schedule error processing events. The error processing events that this module schedules are: (a) ScriptError; and (b) ImageError. The module uses the [core](core) event [bind](core#bind) function to bind to the window to report the error. It sends back an error only, if the handler has valid [ErrorEvent](types#errorevent).
 The error message contains, the line number, file, and stacktrace.
 
 In order to conduct these three main responsibilities. The modules has the following sub-modules:
 
 ## task
 
-The **task** submodule is responsible of scheduling events. The scheduling of events is done using a priority queue, ordered by the priority of each task. This sub-module has inside a series of functions that also help it to complete its responsability.
+The **task** submodule is responsible of scheduling events (i.e., ordering the events of . The scheduling of events is done using a priority queue, ordered by the priority of each task. This sub-module has inside a series of functions that also help it to complete its responsability.
 
 #### schedule
 
