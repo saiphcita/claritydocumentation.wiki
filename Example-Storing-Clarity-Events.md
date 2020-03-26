@@ -1,9 +1,9 @@
-The following tutorial will walk you through the activation of a rest api that will record clarity events via a wordpress plugin. The clarity events will be stored on a mysql database.
+The following tutorial will walk you through the activation of a rest api that will store clarity events. It functions for one of the most popular type of websites: wordpress websites. For this purpose, we use a wordpress plugin to facilitate the storing of Clarity events. The clarity events will be stored on a mysql database.
 
 The project files can be found in the following git repository:
 [https://github.com/saiphcita/wordpress_plugin](https://github.com/saiphcita/wordpress_plugin)
 
-We will start by exploring the wordpress instalation directory, and copying the clarity folder to the next directory  wordpress\htdocs\wp-content\plugins
+We will start by exploring the wordpress installation directory, and copying the clarity folder to the next directory  wordpress\htdocs\wp-content\plugins
 
 Continue by opening the **clarity.php** file. In this file we will set up some general but essential functions.
 
@@ -32,7 +32,7 @@ function clarity_admin_scripts(){
 # Adding tracking code to all wordpress pages
 Thirdly, we create a custom function to insert the clarity script to all website pages. This function will use the **add_action** action hook. Its first parameter will be **wp_head** to add the script to the head of each HTML file.  Its second parameter is the name of our custom function.
 Inside the function, we get the website url by calling **site_url**, another Wordpress function.
-Since admins behaviour does not represent how a website is used, we prevent Clarity from storing such events in our database by checking whether the a Wordpress user is logged or not. If no user is logged, add the script to the HTML head tags.
+Since admins behaviour does not represent how a website is used, we prevent Clarity from storing such events in our database by checking whether the Wordpress user is logged or not. If no user is logged, add the script to the HTML head tags.
 
 The script to be inserted is the following:
 ```
@@ -72,7 +72,7 @@ function clarity_add_script_to_header(){
 }
 ```
 # Frontend calls backend via AJAX POST request
-Finally, we establish our url for AJAX calls using hooking our function to the  **wp_head** action in our add_action hook.
+Finally, we establish our url for AJAX calls by hooking our function to the  **wp_head** action in our add_action hook.
 We open a script tag and define a variable named ajaxurl which calls **admin_url**, a Wordpress function which takes **admin-ajax.php** as a string parameter. **admin-ajax.php** is part of a Wordpress site architecture.
 ```
 add_action('wp_head', 'clarity_admin_ajax');
@@ -89,9 +89,9 @@ function clarity_admin_ajax(){
 Now we will open the file under admin/clarity_api_to_backend.php
 
 * This function uses a global Wordpress class named *wpdb*. 
-* It inserts as a raw each clarity event to a database table. The table name is a concatenation of the Wordpress database prefix and the word *clarity*.
+* It inserts as a row each clarity event to a database table. The table name is a concatenation of the Wordpress database prefix and the word *clarity*.
 * Such table is composed by the following columns: *time*, *eventNumber*, *eventInfo0*, *computerId*, *sessionId1*, *sessionId2*, *sessionId3*, *eventInfo1*, *sessionId2*, and *events*.
-* Once the data is stored, it is prepared and stored in two documents. Both contain the same data. What changes is their format. A first is a PHP file and the second is a json file.
+* Once the data is stored, it is prepared and stored in two documents. Both contain the same data, what changes is their format. The first is a PHP file and the second is a json file.
 * File names have the following convention:
 *computerId*
 *sessionId1*
@@ -133,13 +133,13 @@ To enable the file *api_backend*, a rest route needs to be registered.
 
 This can be done by using a Wordpress function named *register_rest_route*. This function takes three parameters:
 1. The first URL segment after core prefix
-2. The base URL for route you are adding
+2. The base URL for the route you are adding
 3. Either an array of options for the endpoint, or an array of arrays for multiple methods.
 In this particular case, a get method is specified together with a callback function named *clarity_api_to_backend*.
 
 For more information on how to use register_rest_route, check the Wordpress Documentation page: [https://developer.wordpress.org/reference/functions/register_rest_route/](https://developer.wordpress.org/reference/functions/register_rest_route/)
 
-The function *register_rest_route* needs to e embedded in another custom function which will be used as the second parameter for the add_action hook. The first parameter is *rest_api_init*, which corresponds to the name of the action to which the custom function is hooked.
+The function *register_rest_route* needs to be embedded in another custom function which will be used as the second parameter for the add_action hook. The first parameter is *rest_api_init*, which corresponds to the name of the action to which the custom function is hooked.
 
 ```
 add_action( 'rest_api_init', 'register_clarit_rest_route');
