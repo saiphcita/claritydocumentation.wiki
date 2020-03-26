@@ -1,6 +1,6 @@
 # Layout module
 
-This module tracks a website body, DOM, layout as boxes and their attributes.
+This module focuses on tracking the body of a website, its DOM, and the general layout of the website by mapping the design into boxes with attributes.
 
 ## Imported Modules
 * Boxmodel
