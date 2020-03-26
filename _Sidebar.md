@@ -14,4 +14,3 @@
 #### Javascript API
 1. [Upload](Upload)
 1. [Encode](Encode)
-#### REST API
