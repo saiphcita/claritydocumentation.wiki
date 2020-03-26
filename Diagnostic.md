@@ -17,7 +17,7 @@ The module has the following functions and Helper module to complete its objecti
 *end(): This function focuses on terminating the diagnostic process. 
 
 ## Encoding
-This Helper Modules focues on encoding every error depending on the error type, and adds it to the [upload queue](upload#queue)
+This Helper Modules focuses on encoding every error depending on the error type, and adds it to the [upload queue](upload#queue)
 
 
 
