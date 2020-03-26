@@ -95,12 +95,13 @@ export interface Config {
 * **expire**: Default value set to 7 days
 * **ping**: Default value set to 1 minute
 * **timeout**: Default value set to 10 minutes
-* **shutdown**: Default value set to 2 hours
+* **shutdown**:  This is a precautionary check acting as a fail safe mechanism to get out of unexpected situations. Ideally, expectation is that pause / resume will work as designed. However, in some cases involving script errors, we may fail to pause Clarity instrumentation. In those edge cases, we will cut the cord after a configurable shutdown value.
+The only exception is the very last payload, for which we will attempt one final delivery to the server. Default value set to 2 hours
 * **cssRules**: Default value set to false,
 * **lean**: Default value set to false,
 * **tokens**: Authorizations tokens for server authentication, if necesary
 * **url**: URL to upload clarity events
-
+        
 ## Config methods callbacks
 
 # onstart
