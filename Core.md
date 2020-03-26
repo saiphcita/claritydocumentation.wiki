@@ -108,18 +108,10 @@ Sets `data = {}`
 
 Sets `data = {}`
 
-### Task
 
-
-
-```
-
-```
-
-### end()
 
 ## Encoding
-Every error is encoded, depending on the error type, and added to the [upload queue](upload#queue)
+Is another helper module that facilitates encoding errors. Every error is encoded, depending on the error type, and added to the [upload queue](upload#queue).
 
 
 
