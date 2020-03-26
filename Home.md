@@ -87,6 +87,8 @@ export interface Config {
 ## Config attributes
 * **projectId**: The project id is a unique identifier for your website that is used within the main Microsoft Clarity Website. All data packages gathered from your site will contain the projectId, for identification purposes for the backend.
 * **longtask**: Number in milliseconds that sets the limit for clasifing a task as long.
+
+
 The rest are general variables whose description relates to their name.
 * lookahead
 * distance
