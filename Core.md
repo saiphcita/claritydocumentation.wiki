@@ -5,7 +5,7 @@ In order to conduct these three main responsibilities. The modules has the follo
 
 ## task
 
-The **task** submodule is responsible of scheduling events. The scheduling of events is done using a priority queue, ordered by the priority of each task.
+The **task** submodule is responsible of scheduling events. The scheduling of events is done using a priority queue, ordered by the priority of each task. This sub-module has inside a series of functions that also help it to complete its responsability.
 
 #### schedule
 
