@@ -18,7 +18,7 @@ The easiest way to get started is to follow the installation guide
 
 ## Pre Requisits
 
-* A Website
+* Your Website
 * Some development experience
 
 
