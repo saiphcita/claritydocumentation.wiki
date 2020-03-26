@@ -8,7 +8,7 @@ Clarity provides you all these insights by:
 * Inspecting network requests on the page
 * Logging the information by sending JSON objects to a specified endpoint
 
-Clarity is a project in active development. While it's not yet ready for production use, we continue making improvements and encourage the community to join us in the process!
+Clarity is a project in active development. While it's not yet ready for production, we continue making improvements and encourage the community to join us in the process!
 
 # Getting started
 
