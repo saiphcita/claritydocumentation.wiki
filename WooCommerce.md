@@ -25,4 +25,5 @@ Clarity is installed! lets verify the installation:
 
 go to your Wordpress home site, open the developers console tools, by right clicking the page, and select inspect element. Go to the network tab, 
 
+![](verify_upload.jpg)
 
