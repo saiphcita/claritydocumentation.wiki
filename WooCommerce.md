@@ -19,7 +19,7 @@ Click on the right side menu, and select **(head.php)**
 
 Add the Tracking code for clarity, just before the **</head>** tag
 
-** Step 5
+## Step 5
 
 Clarity is installed! lets verify the installation:
 
