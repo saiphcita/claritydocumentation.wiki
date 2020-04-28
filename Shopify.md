@@ -38,6 +38,22 @@ Click **Save** to apply the changes.
 
 ## Step 9
 
+Open **Settings** on the left side Menu
+
+## Step 10
+
+Click on **Checkout**
+
+## Step 11
+
+Scroll down until you reach the **Additional Scripts** box. Add the Tracking code for clarity.
+
+## Step 12
+
+Click **Save**
+
+## Step 13
+
 Clarity is installed! lets verify the installation:
 
 go to your Wordpress home site, open the developers console tools, by right clicking the page, and select inspect element. Go to the network tab, 
