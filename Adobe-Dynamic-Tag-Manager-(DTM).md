@@ -9,6 +9,7 @@ If you are not familiar with 3rd party tags, please read about [3rd party tags](
 # Step 1
 
 Open Adobe Dynamic Tag Management, and select the website you want to add the clarity tracker:
+
 Click Property > Rules > JavaScript/Third Party Tags.
 
 # Step 2
