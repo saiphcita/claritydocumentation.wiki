@@ -25,6 +25,6 @@ Save your settings by going to the bottom of the page:
 
 ## Step6
 
-Wait 24, and check for the plugin to be activated on all the pages set for the funnel you selected
+Wait 24 hours, and check for the plugin to be activated on all the pages set for the funnel you selected
 
   Clarity now will be included in all your websites pages.
