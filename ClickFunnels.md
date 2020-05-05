@@ -23,7 +23,7 @@ Paste the content into the text area
 Save your settings by going to the bottom of the page:
 ![3](https://user-images.githubusercontent.com/1920117/81026376-8a253700-8e3f-11ea-94b1-26fa2e1e33b0.png)
 
-## Step6
+## Step 6
 
 Wait 24 hours, and check for the plugin to be activated on all the pages set for the funnel you selected
 
