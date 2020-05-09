@@ -10,7 +10,7 @@ On the left Menu scroll down and click Settings
 ![1](https://user-images.githubusercontent.com/1920117/81477864-90206c80-91df-11ea-8e5d-fa9c8f852edf.png)
 
 ## Step 3
-Scroll down the the advance settings section and click on **Tracking & Analytics**
+Scroll down to the advance settings section and click on **Tracking & Analytics**
 
 ![2](https://user-images.githubusercontent.com/1920117/81477865-90206c80-91df-11ea-8fd6-c1626d40755a.png)
 
@@ -32,5 +32,5 @@ Make sure,
 And click on apply
 ![4](https://user-images.githubusercontent.com/1920117/81477863-8f87d600-91df-11ea-9d8f-a34ad6fdc763.png)
 
-## Step 6
+## Step 7
   Clarity now will be included in all your websites pages.
