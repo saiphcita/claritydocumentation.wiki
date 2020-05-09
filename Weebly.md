@@ -15,7 +15,8 @@ Copy the Tracking code from the clarity dashboard: [Clarity Dashboard](https://c
 ## Step 4
 Scroll down to the **Header Code** section and past the clarity tracker code
 
-![1](https://user-images.githubusercontent.com/1920117/81485378-35eccf00-9212-11ea-9c7a-97570c89f887.png)
+![0](https://user-images.githubusercontent.com/1920117/81485439-a8f64580-9212-11ea-930b-e5d482af70f9.png)
+
 
 Click **Save**
 
