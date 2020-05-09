@@ -7,7 +7,7 @@ Now, go to the site dashboard you want to activate the clarity tracker.
 ## Step 2
 On the left Menu scroll down and click **SEO**
 
-![1](https://user-images.githubusercontent.com/1920117/81477864-90206c80-91df-11ea-8e5d-fa9c8f852edf.png)
+![0](https://user-images.githubusercontent.com/1920117/81485380-36856580-9212-11ea-979b-89fd1a1a8da4.png)
 
 ## Step 3
 Copy the Tracking code from the clarity dashboard: [Clarity Dashboard](https://clarity.microsoft.com/)
@@ -15,7 +15,7 @@ Copy the Tracking code from the clarity dashboard: [Clarity Dashboard](https://c
 ## Step 4
 Scroll down to the **Header Code** section and past the clarity tracker code
 
-![2](https://user-images.githubusercontent.com/1920117/81477865-90206c80-91df-11ea-8fd6-c1626d40755a.png)
+![1](https://user-images.githubusercontent.com/1920117/81485378-35eccf00-9212-11ea-9c7a-97570c89f887.png)
 
 Click **Save**
 
