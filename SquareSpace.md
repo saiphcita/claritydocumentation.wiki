@@ -1,8 +1,12 @@
-This tutorial will help you activate the clarity tracker on you site, please note that the ability to add the tracker is only available to SquareSpace users that support [Complete Javascript Customization](https://endive-pumpkin-j2ze.squarespace.com/config/)
 
-Please also note that this also documented on the official SquareSpace site:
+This tutorial will help you activate the clarity tracker on you site, please note that the ability to add the tracker is only available to SquareSpace users that support [Complete Javascript Customization](https://endive-pumpkin-j2ze.squarespace.com/config/)
+![0](https://user-images.githubusercontent.com/1920117/81999338-68376b80-961a-11ea-9493-38f787c80b09.png)
+
+Also note that this also documented on the official SquareSpace site:
 
 [Adding custom HTML, CSS, and JavaScript](https://support.squarespace.com/hc/en-us/articles/205815928-Adding-custom-HTML-CSS-and-JavaScript)
+
+It might be better to check the official documentation because SquareSpace is frequently updated.
 
 ## Step 1
 Login to [SquareSpace](https://account.squarespace.com/) account,
@@ -11,30 +15,23 @@ Now, go to the site dashboard you want to activate the clarity tracker.
 ## Step 2
 On the left Menu scroll down and click Settings
 
-![1](https://user-images.githubusercontent.com/1920117/81477864-90206c80-91df-11ea-8e5d-fa9c8f852edf.png)
+![1](https://user-images.githubusercontent.com/1920117/81999340-68d00200-961a-11ea-99ec-173ab77871a1.png)
 
 ## Step 3
-Scroll down to the advance settings section and click on **Tracking & Analytics**
-
-![2](https://user-images.githubusercontent.com/1920117/81477865-90206c80-91df-11ea-8fd6-c1626d40755a.png)
+Scroll down and click on **Advance** 
+![2](https://user-images.githubusercontent.com/1920117/81999343-69689880-961a-11ea-836f-bc04c862f0e0.png)
 
 ## Step 4
-Click on Custom,
+Click on **Code injection**
 
-![3](https://user-images.githubusercontent.com/1920117/81477866-90206c80-91df-11ea-87f6-f952971f7180.png)
+![3](https://user-images.githubusercontent.com/1920117/81999344-69689880-961a-11ea-8b6e-0fc3338e7e9a.png)
 
 ## Step 5
 Copy the Tracking code from the clarity dashboard: [Clarity Dashboard](https://clarity.microsoft.com/)
  
 ## Step 6
-Paste the Clarity tracker code on the **Paste the code snippet here** box
-Make sure, 
-* **All pages** is selected, 
-* **Load code once**
-* Place code In: **Head**
-
-And click on apply
-![4](https://user-images.githubusercontent.com/1920117/81477863-8f87d600-91df-11ea-9d8f-a34ad6fdc763.png)
+Paste the Clarity tracker code on the **Header** box
+![4](https://user-images.githubusercontent.com/1920117/81999345-69689880-961a-11ea-95d2-74993fa4c2b2.png)
 
 ## Step 7
   Clarity now will be included in all your websites pages.
