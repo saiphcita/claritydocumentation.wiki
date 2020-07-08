@@ -7,5 +7,5 @@
 1. [Interaction](Interaction)
 
 #### Examples Using Clarity Library
-1. [Storing Clarity Events](REST-API-that-Records-Clarity-Events)
+1. [Storing Clarity Events](Storing-Clarity-Events)
 1. [Visualizing Clarity Events](Visualizing-Clarity)
