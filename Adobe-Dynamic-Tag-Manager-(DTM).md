@@ -8,16 +8,16 @@ If you are not familiar with 3rd party tags, please read about [3rd party tags](
 
 ## Step 1
 
-Open Adobe Dynamic Tag Management, and select the website you want to add the clarity tracker:
+Open Adobe Dynamic Tag Management. Select the website to install a Clarity tracker:
 
-Click Property > Rules > JavaScript/Third Party Tags.
+Select **Property > Rules > JavaScript/Third Party Tags**.
 
 ## Step 2
-Click Add New Script .
-  A text box opens, where you provide the script name and select Non-Sequential JavaScript
+Select **Add New Script**.
+A text box opens. In the text box, add the script name and select **Non-Sequential JavaScript**.
 
 ## Step 3
-Copy the Tracking code from the clarity dashboard: [Clarity Dashboard](https://clarity.microsoft.com/)
+Copy the [Clarity tracking code](https://clarity.microsoft.com/projects) from your specific Clarity project.
 
 ## Step 4
 Paste the content into the text area, then click Save Code.
