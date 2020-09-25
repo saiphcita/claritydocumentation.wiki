@@ -1,10 +1,8 @@
 These steps only apply to WooCommerce on a WordPress site. 
 
- 
-
 ## Step 1 
 
-Copy the [Clarity tracking code](https://clarity.microsoft.com/) from the dashboard. 
+Copy the **Clarity tracking code** from the dashboard. 
 
  
 
