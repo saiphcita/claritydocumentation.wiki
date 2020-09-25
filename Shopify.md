@@ -1,7 +1,7 @@
 
 ## Step 1
 
-Copy the [Clarity tracking code](https://clarity.microsoft.com/) from the dashboard.
+Copy the **Clarity tracking code** from the dashboard.
 
 ## Step 2
 
@@ -61,4 +61,6 @@ Scroll down to the **Additional scripts** field. Paste the Clarity tra
 ## Step 12
 
 Click **Save**
+
+If you have questions or issues with the installation, please refer to our [FAQ](https://clarity.microsoft.com/faq).
 
