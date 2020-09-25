@@ -15,7 +15,7 @@ Select **Head Tracking Code**
 
 ## Step 4
 
-Copy the [Clarity tracking code](https://clarity.microsoft.com/) from the clarity dashboard: 
+Copy the **Clarity tracking code** from the clarity dashboard: 
  
 ## Step 5
 Paste code into **Head Tracking Code** field.
