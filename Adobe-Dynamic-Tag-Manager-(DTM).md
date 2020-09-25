@@ -11,7 +11,7 @@ Select **Add New Script**.
 A text box opens. In the text box, add the script name and select **Non-Sequential JavaScript**.
 
 ## Step 3
-Copy the [Clarity tracking code](https://clarity.microsoft.com/projects) from your specific Clarity project.
+Copy the **Clarity tracking code** from your specific Clarity project.
 
 ## Step 4
 Paste the code into the text box. Select **Save Code**.
