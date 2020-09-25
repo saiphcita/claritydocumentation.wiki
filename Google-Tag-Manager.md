@@ -15,7 +15,7 @@ Under Custom, select **Custom HTML**
 ![3](https://user-images.githubusercontent.com/1920117/82828080-f19a3980-9e75-11ea-8d1e-8886e4ce0052.png)
 
 ## Step 4
-Copy the  [Clarity tracking code](https://clarity.microsoft.com/) from the dashboard.
+Copy the  **Clarity tracking code** from the dashboard.
  
 ## Step 5
 Paste code in the HTML field. Select **Save**.
@@ -39,6 +39,7 @@ In the **No Triggers Selected** popup, select **Add Trigger**.
 
 The Clarity tracking is code now installed.
 
+If you have questions or issues with the installation, please refer to our [FAQ](https://clarity.microsoft.com/faq).
 
 
 
