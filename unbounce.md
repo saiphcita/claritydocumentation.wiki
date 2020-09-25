@@ -28,7 +28,7 @@ Select **JavaScripts**.
 
 ## Step 4 
 
-Copy the [Clarity tracking code](https://clarity.microsoft.com/) from the dashboard. 
+Copy the **Clarity tracking code** from the dashboard. 
 
   
 
@@ -78,4 +78,5 @@ In Placement dropdown, select **Head**. Select the pages to add the script. Past
 
 The Clarity tracking code is now installed. 
 
+If you have questions or issues with the installation, please refer to our [FAQ](https://clarity.microsoft.com/faq).
  
