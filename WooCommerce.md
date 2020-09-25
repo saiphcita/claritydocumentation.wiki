@@ -35,3 +35,5 @@ Select **header.php**.
 Paste the Clarity tracking code just before the **</head>** tag. 
 
 
+
+
