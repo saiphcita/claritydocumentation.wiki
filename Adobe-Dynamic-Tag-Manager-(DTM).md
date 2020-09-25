@@ -21,3 +21,6 @@ This step adds the new script into the queue for the rule.
 The Clarity tracking is now installed.
 
 [See more on Adobe](https://helpx.adobe.com/dtm/kb/getting-started-with-activation-dynamic-tag-manager-dtm.html)
+
+If you have questions or issues with the installation, please refer to our [FAQ](https://clarity.microsoft.com/faq).
+
