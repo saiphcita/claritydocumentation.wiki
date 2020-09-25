@@ -32,7 +32,7 @@ Select **Custom**.
 
 ## Step 5 
 
-Copy the [Clarity tracking code](https://clarity.microsoft.com/) from the dashboard. 
+Copy the **Clarity tracking code** from the dashboard. 
 
   
 
@@ -47,5 +47,7 @@ The Clarity tracking code is now installed.
  
 
 Please note Clarity can only be used with accounts with a registered domain on Wix.  
+
+If you have questions or issues with the installation, please refer to our [FAQ](https://clarity.microsoft.com/faq).
 
  
