@@ -62,15 +62,3 @@ Scroll down to the **Additional scripts** field. Paste the Clarity tra
 
 Click **Save**
 
-## Step 13
-
-The Clarity tracking code is now installed. 
-
-To verify it's working: 
-
-* Go to your Shopify site 
-* Open the Developers Console Tools by right clicking the page 
-* Select Inspect element 
-* Go to the network tab
-* You should see the Clarity tracker sending events 
-* You should see the Clarity tracker sending events
