@@ -34,20 +34,4 @@ Select **header.php**.
 
 Paste the Clarity tracking code just before the **</head>** tag. 
 
- 
-
-## Step 5 
-
-The Clarity tracking code is now installed. 
-
-To verify it's working:
-
-* Go to your WooCommerce site 
-* Open the Developers Console Tools by right clicking the page 
-* Select Inspect element 
-* Go to the network tab
-* You should see the Clarity tracker sending events 
-* You should see the Clarity tracker sending events
-
-![verify_upload png](https://user-images.githubusercontent.com/1920117/87069825-7ef2dc80-c1dd-11ea-9dd9-e1730ab939c6.jpg)
 
