@@ -34,7 +34,6 @@ Select **header.php**.
 
 Paste the Clarity tracking code just before the **</head>** tag. 
 
-If you have questions or issues with the installation, please refer to our [FAQ]("https://clarity.microsoft.com/faq")
-
+If you have questions or issues with the installation, please refer to our [FAQ](https://clarity.microsoft.com/faq).
 
 
