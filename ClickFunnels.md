@@ -27,3 +27,5 @@ Select **Save**
 ## Step 7
 
 Wait 24 hours to confirm on ClickFunnels that the Clarity tracking code is working.
+
+If you have questions or issues with the installation, please refer to our [FAQ](https://clarity.microsoft.com/faq).
