@@ -12,7 +12,7 @@ Select **Advanced.>Code Injection**.
 ![3](https://user-images.githubusercontent.com/1920117/81999344-69689880-961a-11ea-8b6e-0fc3338e7e9a.png)
 
 ## Step 3
-Copy the [Clarity tracking code](https://clarity.microsoft.com/) from the dashboard.
+Copy the **Clarity tracking code** from the dashboard.
  
 ## Step 4
 Paste code in the **Header** field.
@@ -26,3 +26,5 @@ Paste code in the **Header** field.
 The Clarity tracking code is now installed. 
 
 Please note: Clarity can only be used with Squarespace plans that support complete customization with JavaScript. Check your plan. 
+
+If you have questions or issues with the installation, please refer to our [FAQ](https://clarity.microsoft.com/faq).
