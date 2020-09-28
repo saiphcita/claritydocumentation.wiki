@@ -1,6 +1,6 @@
 
 ## Step 1
-Go to your Squarespace site **Settings** to install a Clarity tracking code.  
+Go to your [Squarespace](https://www.squarespace.com/) site **Settings** to install a Clarity tracking code.  
 
 ![1](https://user-images.githubusercontent.com/1920117/81999340-68d00200-961a-11ea-99ec-173ab77871a1.png)
 
